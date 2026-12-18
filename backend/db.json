@@ -1,1 +1,67 @@
-{"blogs":[{"id":1,"title":"Welcome to the blog","author":"Admin","content":"This is the first post. Use Add Blog to write your own, edit this one, or delete it.","imageUrl":"","videoUrl":"","createdAt":"2026-01-01T00:00:00.000Z"}]}
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Welcome to the blog",
+      "author": "Admin",
+      "content": "This is the first post. Use Add Blog to write your own, edit this one, or delete it.",
+      "imageUrl": "",
+      "videoUrl": "",
+      "createdAt": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Getting started with React hooks",
+      "author": "Doyel Hazra",
+      "content": "Hooks let function components hold state and run side effects. useState stores values that change over time, while useEffect runs code after a render, such as fetching data. Start with these two, then explore useMemo and useCallback when you need to avoid repeated work.",
+      "imageUrl": "https://picsum.photos/seed/react-hooks/800/500",
+      "videoUrl": "",
+      "createdAt": "2026-12-11T10:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Why I use Axios instead of fetch",
+      "author": "Aarav Sen",
+      "content": "Axios gives you a shared instance with a base URL, automatic JSON parsing, timeouts and clear error objects. Keeping one configured instance in a services file means components never repeat API addresses, which makes switching between development and production simple.",
+      "imageUrl": "https://picsum.photos/seed/axios-api/800/500",
+      "videoUrl": "",
+      "createdAt": "2026-12-12T10:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "A simple guide to REST and CRUD",
+      "author": "Meera Das",
+      "content": "CRUD stands for Create, Read, Update and Delete. In a REST API these map to POST, GET, PUT or PATCH, and DELETE requests on a resource such as /blogs. Learning this pattern once lets you build almost any data driven application.",
+      "imageUrl": "https://picsum.photos/seed/rest-crud/800/500",
+      "videoUrl": "",
+      "createdAt": "2026-12-13T10:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Deploying a React app: lessons learned",
+      "author": "Doyel Hazra",
+      "content": "The frontend and the API are deployed separately. Put the API address in an environment variable, allow the frontend domain in the server's CORS settings, and rebuild after changing any variable. Most deployment bugs come from forgetting one of these three steps.",
+      "imageUrl": "https://picsum.photos/seed/deploy-lessons/800/500",
+      "videoUrl": "",
+      "createdAt": "2026-12-14T10:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Big Buck Bunny: a video post",
+      "author": "Admin",
+      "content": "This post shows how a video appears on the details page. Open View Details to watch the short clip, which is loaded from the video URL stored with the blog.",
+      "imageUrl": "https://picsum.photos/seed/bunny-video/800/500",
+      "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "createdAt": "2026-12-15T10:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Tips for writing a clear blog post",
+      "author": "Riya Paul",
+      "content": "Start with one idea and say it plainly in the first paragraph. Use short sentences, add an example, and finish with what the reader can do next. Reading your draft aloud is the quickest way to find the awkward parts.",
+      "imageUrl": "https://picsum.photos/seed/writing-tips/800/500",
+      "videoUrl": "",
+      "createdAt": "2026-12-16T10:00:00.000Z"
+    }
+  ]
+}
