@@ -33,6 +33,10 @@ export default function BlogList() {
 
   return (
     <>
+      <div className="page-head">
+        <h1>{query ? `Results for “${query}”` : 'Latest posts'}</h1>
+        {!loading && !error && <p>{blogs.length} {blogs.length === 1 ? 'post' : 'posts'}</p>}
+      </div>
       <div className="toolbar">
         <input type="search" placeholder="Search by title, author or content" value={search} onChange={(e) => setSearch(e.target.value)} aria-label="Search blogs" />
         <Link to="/new" className="btn primary">Add Blog</Link>
@@ -46,7 +50,7 @@ export default function BlogList() {
         <div className="grid">
           {blogs.map((b) => (
             <article className="card" key={b.id}>
-              <Media blog={b} />
+              {b.imageUrl ? <Media blog={b} /> : <div className="ph" aria-hidden="true" style={{ background: `hsl(${((Number(b.id) || 1) * 67) % 360} 40% 36%)` }}>{b.title.charAt(0).toUpperCase()}</div>}
               <div className="body">
                 <h2>{b.title}</h2>
                 <p className="meta">By {b.author}{b.videoUrl ? ' · includes video' : ''}</p>

@@ -29,3 +29,16 @@ input,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-
 .overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);display:grid;place-items:center;z-index:10;padding:16px}
 .dialog{background:#fff;border-radius:8px;padding:24px;max-width:400px;width:100%}.dialog h3{margin-top:0}
 @media(max-width:520px){.toolbar{flex-direction:column}.detail h1{font-size:1.7rem}}
+/* visual refresh */
+.nav{background:#16202e;border-bottom:0;padding:14px 24px}
+.brand{color:#fff;font-size:1.6rem}.nav nav a{color:#c9d3e3}.nav nav a.active{color:#fff}
+.wrap{padding-top:36px}
+.page-head{margin:0 0 24px}.page-head h1{font-size:2.5rem;margin:0}.page-head p{margin:4px 0 0;color:var(--mut)}
+.toolbar input{padding:12px 14px;font-size:1rem;border-radius:8px}
+.btn{border-radius:8px}.btn.primary:hover{filter:brightness(1.12)}
+.grid{gap:24px}
+.card{box-shadow:0 1px 2px rgba(22,32,46,.06);transition:box-shadow .2s,transform .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(22,32,46,.14)}
+.card .body{padding:20px;gap:10px}.card h2{font-size:1.35rem}
+.ph{height:150px;display:grid;place-items:center;color:rgba(255,255,255,.92);font:700 3.6rem Fraunces,Georgia,serif}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
